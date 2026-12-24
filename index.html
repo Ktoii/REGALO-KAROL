@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <meta name="description" content="Un pequeño regalo de Navidad hecho con amor.">
+  <title>Karol</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}
+  </script>
+  <script type="module" src="JS/script.js"></script>
+</head>
+<body>
+  <main class="gift">
+    <section class="intro-view" id="introView">
+    <div class="eyebrow"><span class="status-dot"></span> UN REGALITO HECHO PARA TI</div>
+    <h1>Para la persona que<br><em>ilumina mis días</em></h1>
+    <p class="intro">Esta Navidad quería regalarte algo que floreciera cada vez que lo miraras.</p>
+
+    <section class="garden" aria-label="Animación de lirios luminosos">
+      <div class="moon" aria-hidden="true"></div>
+      <canvas id="garden" aria-label="Ramo tridimensional animado de cinco lirios rosados"></canvas>
+      <canvas id="introCanvas" aria-hidden="true"></canvas>
+      <div class="garden-note" aria-hidden="true"><span>✦</span> PARA KAROL <span>✦</span></div>
+      <div class="garden-sparkles" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+      <div class="garden-caption" id="gardenCaption">Un jardín se prepara para florecer…</div>
+      <button class="skip-intro" id="skipIntro" type="button">Saltar intro</button>
+    </section>
+
+    <p class="sr-only" id="stageStatus" aria-live="polite"></p>
+    <a class="letter-button" id="letterButton" href="HTML/recuerdos.html" hidden>
+      <span>♡</span> Hay algo para ti <span class="button-arrow">↗</span>
+    </a>
+    </section>
+    <footer>Con amor, siempre <span>✦</span></footer>
+  </main>
+</body>
+</html>

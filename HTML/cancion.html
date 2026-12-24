@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090611"><title>Nuestra canción</title><link rel="stylesheet" href="../CSS/recuerdos.css"><script src="../JS/recuerdos.js" defer></script></head>
+<body>
+  <div class="night-sky" aria-hidden="true"></div>
+  <main class="memory-page song-page">
+    <img class="lily-frame" src="../assets/lily-frame.svg" alt="" aria-hidden="true">
+    <a class="return-link" href="recuerdos.html">← Volver a los recuerdos</a>
+    <header class="detail-heading"><div class="eyebrow"><span></span></div><h1>Nuestra <em>canción</em></h1><p>Hay canciones que, apenas empiezan, ya se sienten como volver a casa.</p></header>
+    <div class="record-scene" aria-hidden="true">
+      <div class="record-ring ring-one"></div><div class="record-ring ring-two"></div>
+      <svg viewBox="0 0 240 240"><defs><radialGradient id="vinyl"><stop stop-color="#593750"/><stop offset=".55" stop-color="#241a31"/><stop offset="1" stop-color="#0a0912"/></radialGradient><radialGradient id="vinylLabel"><stop stop-color="#ffe3c8"/><stop offset=".68" stop-color="#df92b9"/><stop offset="1" stop-color="#9a5d87"/></radialGradient></defs><circle cx="120" cy="120" r="100" fill="url(#vinyl)" stroke="#f0c9e3" stroke-opacity=".47"/><circle cx="120" cy="120" r="86" fill="none" stroke="#fff" stroke-opacity=".12"/><circle cx="120" cy="120" r="70" fill="none" stroke="#fff" stroke-opacity=".12"/><circle cx="120" cy="120" r="54" fill="none" stroke="#fff" stroke-opacity=".12"/><circle cx="120" cy="120" r="33" fill="url(#vinylLabel)"/><path d="M120 105c-10-12-23 1 0 20 23-19 10-32 0-20Z" fill="#fff0e3"/><circle cx="120" cy="120" r="3" fill="#43203c"/></svg>
+    </div>
+    <section class="content-panel song-panel" aria-label="Reproductor de canciones">
+      <div class="now-playing"><span class="playing-orbit" aria-hidden="true">♫</span><div><span class="track-label">SONANDO PARA TI</span><h2 id="trackTitle">Yo Voy A Amarte</h2><p id="trackArtist">Junior H</p></div></div>
+      <audio id="audioTrack" controls preload="metadata" src="../media/musica/Yo%20Voy%20A%20Amarte%20-%20Junior%20H.mp3" aria-label="Reproducir Yo Voy A Amarte"></audio>
+      <p class="native-player-note">Usa el reproductor para escuchar, pausar y ajustar el volumen.</p>
+      <div class="track-list" aria-label="Lista de canciones">
+        <button class="track-row is-active" type="button" data-track="0" data-title="Yo Voy A Amarte" data-artist="Junior H" data-file="../media/musica/Yo Voy A Amarte - Junior H.mp3"><span class="track-number">01</span><span class="track-details"><strong>Yo Voy A Amarte</strong><small>Junior H · La principal</small></span><span class="track-play">♫</span></button>
+        <button class="track-row" type="button" data-track="1" data-title="Ábreme el Pecho" data-artist="Jorge Guerrero" data-file="../media/musica/Jorge Guerrero - Ábreme el Pecho - Jorge Guerrero.mp3"><span class="track-number">02</span><span class="track-details"><strong>Ábreme el Pecho</strong><small>Jorge Guerrero</small></span><span class="track-play">♫</span></button>
+        <button class="track-row" type="button" data-track="2" data-title="Nunca Jamás" data-artist="Penyair" data-file="../media/musica/Penyair - Nunca Jamas prod. Alka_Produce (Visualizer) - Penyair Oficial.mp3"><span class="track-number">03</span><span class="track-details"><strong>Nunca Jamás</strong><small>Penyair</small></span><span class="track-play">♫</span></button>
+        <button class="track-row" type="button" data-track="3" data-title="Tus Vueltas" data-artist="Milo j" data-file="../media/musica/Tus Vueltas - Milo j.mp3"><span class="track-number">04</span><span class="track-details"><strong>Tus Vueltas</strong><small>Milo j</small></span><span class="track-play">♫</span></button>
+      </div>
+      <p class="player-note" id="playerStatus" aria-live="polite">Elige una canción y dale al play ♡</p>
+    </section>
+  </main>
+</body>
+</html>

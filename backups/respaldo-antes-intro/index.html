@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <meta name="description" content="Un pequeño regalo de Navidad hecho con amor.">
+  <title>Para ti, con todo mi amor ✨</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}
+  </script>
+  <script type="module" src="JS/script.js"></script>
+</head>
+<body>
+  <main class="gift">
+    <div class="eyebrow"><span class="status-dot"></span> UN REGALITO HECHO PARA TI</div>
+    <h1>Para la persona que<br><em>ilumina mis días</em></h1>
+    <p class="intro">Esta Navidad quería regalarte algo que floreciera cada vez que lo miraras.</p>
+
+    <section class="garden" aria-label="Animación de lirios luminosos">
+      <canvas id="garden" aria-label="Ramo tridimensional animado de tres lirios rosados"></canvas>
+      <div class="garden-note" aria-hidden="true"><span>✦</span> PARA KAROL <span>✦</span></div>
+      <div class="garden-sparkles" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+      <div class="garden-caption">arrastra para girar · hecho con cariño</div>
+    </section>
+
+    <button class="letter-button" id="letterButton" aria-expanded="false" aria-controls="letter">
+      <span>♡</span> Abrir mi cartita <span class="button-arrow">↗</span>
+    </button>
+
+    <article class="letter" id="letter" hidden>
+      <div class="letter-top">PARA MI PERSONA FAVORITA</div>
+      <p>Mi amor,</p>
+      <p>Gracias por hacer que los días comunes se sientan especiales. Ojalá esta Navidad te devuelva un poquito de toda la alegría y la ternura que tú me das.</p>
+      <p>Te elegiría en cada estación, en cada lugar y en cada versión de mi vida. Este pequeño jardín es para recordarte que, incluso en invierno, lo bonito siempre encuentra la forma de florecer.</p>
+      <p class="signoff">Feliz Navidad, mi vida.<br><span>Con todo mi amor ♡</span></p>
+    </article>
+    <footer>Con amor, siempre <span>✦</span></footer>
+  </main>
+</body>
+</html>
